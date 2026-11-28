@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AV Screen Information</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="panel" id="screen-info">
+    <p class="intro">Production notes for this card. Changes are shared with everyone who can view this card.</p>
+    <form id="info-form">
+      <div class="field">
+        <label for="screen-name">Name/ID of Screen</label>
+        <textarea id="screen-name" name="screenid" rows="1" maxlength="1200" placeholder="Enter screen ID…"></textarea>
+      </div>
+      <div class="field">
+        <label for="floor-image">Bottom of Screen Image from Floor</label>
+        <textarea id="floor-image" name="floorImage" rows="1" maxlength="1200" placeholder="Enter image details…"></textarea>
+      </div>
+      <div class="field">
+        <label for="truss-image">Top of Screen Image to Truss</label>
+        <textarea id="truss-image" name="trussImage" rows="1" maxlength="1200" placeholder="Enter image details…"></textarea>
+      </div>
+      <div class="field">
+        <label for="floor-frame">Bottom of Frame from Floor</label>
+        <textarea id="floor-frame" name="floorFrame" rows="1" maxlength="1200" placeholder="Enter frame details…"></textarea>
+      </div>
+      <div class="field">
+        <label for="truss-frame">Top of Frame to Truss</label>
+        <textarea id="truss-frame" name="trussFrame" rows="1" maxlength="1200" placeholder="Enter frame details…"></textarea>
+      </div>
+      <div class="field">
+        <label for="frame-CL">Onstage Frame Edge to CL</label>
+        <textarea id="frame-CL" name="framecl" rows="1" maxlength="1200" placeholder="Enter frame details…"></textarea>
+      </div>
+      <div class="field">
+        <label for="frame-eot">Onstage Frame Edge to End of Truss</label>
+        <textarea id="frame-eot" name="frameeot" rows="1" maxlength="1200" placeholder="Enter frame details…"></textarea>
+      </div>
+      <div class="field">
+        <label for="image-lens">Lens Number for Projector</label>
+        <textarea id="image-lens" name="imageLens" rows="1" maxlength="1200" placeholder="Enter Lens details…"></textarea>
+      </div>
+      <div class="actions">
+        <button type="submit" id="save-button">Save information</button>
+        <span id="status" role="status" aria-live="polite"></span>
+      </div>
+    </form>
+  </main>
+  <script src="https://p.trellocdn.com/power-up.min.js"></script>
+  <script src="./section.js"></script>
+</body>
+</html>
